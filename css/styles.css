@@ -1,0 +1,849 @@
+/* --  GLOBAL STYLES  --*/
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: "Roboto", sans-serif;
+	line-height: 1.6;
+	background: #fafafa;
+	color: #333;
+}
+
+/* --  NAVIGATION  --*/
+nav {
+	background: white;
+	padding: 2rem;
+	border-bottom: 1px solid #eee;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+nav h2 {
+	font-family: "Nunito Sans", sans-serif;
+	font-weight: 300;
+	font-size: 1.5rem;
+	color: #333;
+}
+
+.nav-links {
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+}
+.nav-text-link {
+	color: #333;
+	text-decoration: none;
+}
+.nav-icon-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	background: #f8f8f8;
+	border-radius: 50%;
+	color: #666;
+	border: 1px solid #eee;
+	cursor: pointer;
+}
+
+.nav-icon-btn:hover,
+.nav-icon-btn.active {
+	background: #333;
+	color: white;
+	border-color: #333;
+}
+
+.nav-icon-btn svg {
+	width: 20px;
+	height: 20px;
+}
+
+/* --  HERO SECTION  --*/
+.hero {
+	height: 70vh;
+	position: relative;
+	overflow: hidden;
+}
+
+.hero-image {
+	position: relative;
+	width: 100%;
+	height: 100%;
+}
+
+.hero-image img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center 95%;
+	filter: brightness(0.7);
+}
+
+.hero-overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.hero-content {
+	text-align: center;
+	color: white;
+}
+
+.hero-content h1 {
+	font-family: "Nunito Sans", sans-serif;
+	font-size: 4rem;
+	font-weight: 300;
+	margin-bottom: 1rem;
+	letter-spacing: -1px;
+}
+
+.hero-content p {
+	font-size: 1.3rem;
+	font-weight: 300;
+	opacity: 0.9;
+}
+
+/* --  SEARCH SECTION  --*/
+.search-section {
+	padding: 3rem 2rem;
+	background: white;
+}
+
+.search-container {
+	max-width: 800px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+.search-container h2 {
+	font-family: "Nunito Sans", sans-serif;
+	font-size: 2rem;
+	font-weight: 400;
+	margin-bottom: 2rem;
+	color: #333;
+}
+
+.search-form {
+	display: flex;
+	gap: 1rem;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	margin-bottom: 1rem;
+}
+
+#ingredient-input {
+	flex: 1;
+	min-width: 300px;
+	padding: 1rem 1.5rem;
+	border: 2px solid #eee;
+	border-radius: 5px;
+	font-size: 1rem;
+	font-family: "Roboto", sans-serif;
+}
+
+#ingredient-input:focus {
+	outline: none;
+	border-color: #333;
+}
+
+#find-meal-btn {
+	padding: 1rem 2rem;
+	background: #333;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	font-family: "Roboto", sans-serif;
+	font-size: 1rem;
+	cursor: pointer;
+}
+
+#find-meal-btn:hover {
+	background: #555;
+}
+
+/* --  ABOUT SECTION  --*/
+.about-banner {
+	padding: 3rem 2rem;
+	background: #f5f4f0;
+}
+.about-banner-container {
+	max-width: 1400px;
+	margin: 0 auto;
+	display: flex;
+	align-items: center;
+	gap: 3rem;
+	justify-content: center;
+}
+.about-banner-image {
+	width: 450px;
+	object-fit: contain;
+	flex-shrink: 0;
+}
+.about-banner-text {
+	flex: 1;
+}
+.about-banner-container h2 {
+	font-family: "Nunito Sans", sans-serif;
+	font-size: 2rem;
+	font-weight: 400;
+	margin-bottom: 1.5rem;
+	color: #333;
+	text-align: center;
+}
+
+.about-banner-container p {
+	font-size: 1.2rem;
+	line-height: 1.8;
+	color: #666;
+	text-align: center;
+}
+
+/* --  MEALS GRID  --*/
+.meals-grid-section {
+	padding: 2rem;
+	background: white;
+}
+
+.meals-grid {
+	margin-top: 3rem;
+}
+
+.meals-grid h3 {
+	font-family: "Nunito Sans", sans-serif;
+	font-size: 1.5rem;
+	font-weight: 400;
+	text-align: center;
+	margin-bottom: 2rem;
+	color: #333;
+}
+
+.meal-options {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 2rem;
+	margin-bottom: 2rem;
+}
+
+.meal-option {
+	border: 1px solid #eee;
+	border-radius: 8px;
+	overflow: hidden;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.meal-option:hover {
+	border-color: #333;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+	transform: translateY(-4px);
+}
+
+.meal-option img {
+	width: 100%;
+	display: block;
+}
+
+.meal-option-info {
+	padding: 1.5rem;
+}
+
+.meal-option-info h4 {
+	font-family: "Nunito Sans", sans-serif;
+	font-size: 1.3rem;
+	font-weight: 400;
+	margin-bottom: 0.5rem;
+	color: #333;
+}
+
+.meal-option-info p {
+	color: #666;
+	font-size: 0.9rem;
+	line-height: 1.4;
+	margin-bottom: 1rem;
+	display: -webkit-box;
+	-webkit-line-clamp: 3;
+	line-clamp: 3;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+
+/* Meal Actions */
+.meal-actions {
+	display: flex;
+	gap: 0.5rem;
+	margin-top: 1rem;
+}
+
+.select-meal-btn {
+	flex: 1;
+	padding: 0.75rem;
+	background: #333;
+	color: white;
+	border: none;
+	border-radius: 5px 0 0 5px;
+	font-family: "Roboto", sans-serif;
+	cursor: pointer;
+}
+
+.select-meal-btn:hover {
+	background: #555;
+}
+
+.view-recipe-btn {
+	flex: 1;
+	padding: 0.75rem;
+	background: #f5f4f0;
+	color: #333;
+	border: 1px solid #e5e7eb;
+	border-radius: 0 5px 5px 0;
+	font-family: "Roboto", sans-serif;
+	font-size: 0.9rem;
+	cursor: pointer;
+}
+.view-recipe-btn:hover {
+	background: #e8e6e1;
+	border-color: #d1d5db;
+}
+
+/* --  SELECTED MEAL IN CART  --*/
+.selected-meal-section {
+	margin-bottom: 2rem;
+	padding: 1.5rem 0;
+	background: #f5f4f0;
+	border-radius: 8px;
+	border-left: 4px solid #b91c1c;
+}
+
+.selected-meal-display {
+	display: flex;
+	gap: 1.5rem;
+	align-items: flex-start;
+	margin-bottom: 1.5rem;
+	padding: 0 1.5rem;
+}
+
+.selected-meal-thumb {
+	width: 120px;
+	height: 120px;
+	object-fit: cover;
+	border-radius: 8px;
+	flex-shrink: 0;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.selected-meal-details h3 {
+	font-size: 1.4rem;
+	margin-bottom: 0.5rem;
+	color: #333;
+}
+
+.meal-category {
+	font-size: 0.9rem;
+	color: #b91c1c;
+	margin-bottom: 0.5rem;
+	font-weight: 500;
+}
+
+.meal-description {
+	font-size: 1rem;
+	color: #666;
+	margin: 0;
+}
+
+/* Selected Meal Button Row */
+.selected-meal-button-row {
+	display: flex;
+	gap: 0.75rem;
+	justify-content: center;
+	padding: 0 1.5rem;
+}
+.action-row-btn {
+	flex: 1;
+	padding: 0.8rem 1rem;
+	border: 1px solid #e5e7eb;
+	border-radius: 6px;
+	font-family: "Roboto", sans-serif;
+	font-size: 0.9rem;
+	font-weight: 500;
+	cursor: pointer;
+}
+.action-row-btn.recipe-btn,
+.action-row-btn.search-btn {
+	background: white;
+	color: #6b7280;
+}
+.action-row-btn.recipe-btn:hover,
+.action-row-btn.search-btn:hover {
+	background: #f9fafb;
+	border-color: #d1d5db;
+}
+.action-row-btn.add-btn {
+	background: #333;
+	color: white;
+	border: none;
+}
+.action-row-btn.add-btn:hover {
+	background: #555;
+}
+/* --  CART  --*/
+.my-orders-cart {
+	position: fixed;
+	top: 0;
+	right: -400px;
+	width: 400px;
+	height: 100%;
+	background: white;
+	z-index: 1000;
+	box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+	overflow-y: auto;
+}
+.my-orders-cart.show {
+	right: 0;
+}
+.cart-container {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+}
+.cart-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 1.5rem 2rem;
+	border-bottom: 1px solid #eee;
+	background: #fafafa;
+	position: sticky;
+	top: 0;
+	z-index: 10;
+}
+
+.cart-header h2 {
+	font-family: "Nunito Sans", sans-serif;
+	font-size: 1.5rem;
+	font-weight: 400;
+	color: #333;
+	margin: 0;
+}
+
+.close-btn-circle {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	background: #f5f5f5;
+	border: 1px solid #ddd;
+	cursor: pointer;
+	color: #666;
+}
+
+.close-btn-circle:hover {
+	background: #333;
+	color: white;
+	border-color: #333;
+}
+
+.orders-summary {
+	padding: 2rem;
+	flex: 1;
+	overflow-y: auto;
+	background: #fafafa;
+}
+
+.cart-section-title {
+	font-family: "Nunito Sans", sans-serif;
+	font-size: 1.2rem;
+	font-weight: 500;
+	color: #333;
+	margin: 1.5rem 0 1rem 0;
+	padding-bottom: 0.5rem;
+	border-bottom: 2px solid #eee;
+}
+
+.cart-section-title:first-child {
+	margin-top: 0;
+}
+
+.cart-section-title.completed-title {
+	color: #b91c1c;
+	border-bottom-color: #fecaca;
+}
+
+.cart-item {
+	background: white;
+	padding: 1rem;
+	border-radius: 8px;
+	margin-bottom: 1rem;
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.cart-item.completed-order {
+	background: #f5f4f0;
+	border-left: 3px solid #b91c1c;
+	opacity: 0.85;
+}
+
+.cart-item:last-child {
+	margin-bottom: 0;
+}
+
+.cart-item img {
+	width: 60px;
+	height: 60px;
+	object-fit: cover;
+	border-radius: 5px;
+	flex-shrink: 0;
+}
+
+.cart-item-details {
+	flex: 1;
+}
+
+.cart-item-name {
+	font-weight: 600;
+	color: #333;
+	margin-bottom: 0.25rem;
+}
+
+.cart-item-order-number {
+	font-size: 0.85rem;
+	color: #b91c1c;
+	font-weight: 500;
+	margin-bottom: 0.25rem;
+}
+
+.cart-item-status {
+	font-size: 0.85rem;
+	color: #b91c1c;
+	font-weight: 500;
+}
+
+/* Cart Footer */
+.cart-footer {
+	padding: 1.5rem 2rem;
+	background: #fafafa;
+	border-top: 1px solid #eee;
+	display: flex;
+	gap: 1rem;
+	margin-top: auto;
+	margin-bottom: 5rem;
+}
+
+.cart-footer-btn {
+	flex: 1;
+	padding: 0.8rem 2rem;
+	border: 1px solid #e5e7eb;
+	border-radius: 5px;
+	font-family: "Roboto", sans-serif;
+	font-size: 0.9rem;
+	font-weight: 400;
+	cursor: pointer;
+	background: white;
+	color: #333;
+}
+
+.cart-footer-btn:hover {
+	background: #f9fafb;
+}
+
+.secondary-cart-btn {
+	color: #6b7280;
+}
+
+.secondary-cart-btn:hover {
+	border-color: #d1d5db;
+	color: #374151;
+}
+
+.empty-cart {
+	text-align: center;
+	padding: 3rem 2rem;
+}
+
+.empty-cart h3 {
+	color: #333;
+	margin-bottom: 1rem;
+	font-family: "Nunito Sans", sans-serif;
+	font-weight: 400;
+}
+
+.continue-shopping-btn {
+	padding: 0.8rem 2rem;
+	background: #333;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	font-family: "Roboto", sans-serif;
+	cursor: pointer;
+	margin-top: 1rem;
+}
+.continue-shopping-btn:hover {
+	background: #555;
+}
+/* --  RECIPE SECTION  --*/
+.recipe-section {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	z-index: 2000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.recipe-section-overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.5);
+	cursor: pointer;
+}
+
+.recipe-section-content {
+	background: white;
+	border-radius: 12px;
+	max-width: 800px;
+	width: 90%;
+	max-height: 90vh;
+	overflow: hidden;
+	position: relative;
+	z-index: 2001;
+	box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+		0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.recipe-section-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 2rem 2.5rem 1rem;
+	border-bottom: 1px solid #f3f4f6;
+}
+
+.recipe-section-header h2 {
+	font-family: "Nunito Sans", sans-serif;
+	font-size: 1.8rem;
+	font-weight: 600;
+	color: #333;
+	margin: 0;
+}
+
+.recipe-content {
+	padding: 2rem 2.5rem;
+	max-height: 70vh;
+	overflow-y: auto;
+}
+
+.recipe-image {
+	max-width: 300px;
+	height: 250px;
+	object-fit: cover;
+	border-radius: 12px;
+	margin: 0 auto 2rem;
+	display: block;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-detail-section {
+	margin-bottom: 2rem;
+}
+
+.recipe-detail-section h3 {
+	font-family: "Nunito Sans", sans-serif;
+	font-size: 1.3rem;
+	font-weight: 600;
+	color: #333;
+	margin-bottom: 1rem;
+	padding-bottom: 0.5rem;
+	border-bottom: 2px solid #f5f4f0;
+}
+
+.recipe-instructions {
+	line-height: 1.7;
+	color: #4b5563;
+	font-size: 1rem;
+}
+
+.ingredients-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 0.5rem;
+	list-style: none;
+}
+
+.ingredients-list li {
+	background: #f9fafb;
+	padding: 0.75rem 1rem;
+	border-radius: 6px;
+	border-left: 3px solid #b91c1c;
+	font-size: 0.9rem;
+	color: #374151;
+}
+
+.meal-info {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 1rem;
+	margin-bottom: 2rem;
+}
+
+.info-item {
+	background: #fafafa;
+	padding: 1rem;
+	border-radius: 8px;
+	text-align: center;
+}
+
+.info-item strong {
+	display: block;
+	color: #b91c1c;
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	margin-bottom: 0.25rem;
+}
+
+.info-item span {
+	color: #374151;
+	font-weight: 500;
+}
+
+/* --  FOOTER  --*/
+footer {
+	background: #1a1a1a;
+	padding: 4rem 0;
+}
+
+.footer-content {
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 0 2rem;
+	text-align: center;
+}
+
+.footer-content p {
+	margin: 0.5rem 0;
+	font-size: 0.95rem;
+	color: #ffffff;
+	font-weight: 300;
+}
+
+.footer-content a {
+	color: #ffffff;
+	text-decoration: none;
+}
+
+.footer-content a:hover {
+	color: #e8e6e1;
+}
+
+/* Social Media Icons */
+.social-media {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 1.5rem;
+	margin: 1.5rem 0;
+}
+.social-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	color: #ffffff;
+	text-decoration: none;
+	border: 1px solid #444;
+}
+.social-icon:hover {
+	background: #f5f4f0;
+	color: #000;
+	border-color: #e8e6e1;
+}
+.social-icon:hover svg {
+	fill: #000;
+}
+.social-icon svg {
+	width: 18px;
+	height: 18px;
+	fill: currentColor;
+}
+/* --  RESPONSIVE DESIGN  --*/
+@media (max-width: 768px) {
+	.hero-content h1 {
+		font-size: 2.5rem;
+	}
+	nav {
+		flex-direction: column;
+		padding: 1rem;
+	}
+	.search-form {
+		flex-direction: column;
+	}
+	#ingredient-input,
+	#find-meal-btn {
+		width: 100%;
+	}
+	.meal-options,
+	.meal-info,
+	.ingredients-list {
+		grid-template-columns: 1fr;
+	}
+	.about-banner-container {
+		flex-direction: column;
+	}
+	.about-banner-image {
+		max-width: 300px;
+	}
+	.selected-meal-display,
+	.selected-meal-button-row,
+	.cart-footer,
+	.meal-actions {
+		flex-direction: column;
+	}
+	.my-orders-cart {
+		width: 320px;
+		right: -320px;
+	}
+	.recipe-section-content {
+		width: 95%;
+	}
+	.meal-actions .select-meal-btn,
+	.view-recipe-btn {
+		border-radius: 5px;
+	}
+}
+@media (max-width: 480px) {
+	.hero-content h1 {
+		font-size: 2rem;
+	}
+	.about-banner-image {
+		max-width: 250px;
+	}
+}
