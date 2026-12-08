@@ -1,4 +1,4 @@
-# Chef's Favorite Meals
+# Chef's Favourite Meals
 
 A recipe ordering web app built with HTML, CSS and vanilla JavaScript. Search by main ingredient, browse meal suggestions from TheMealDB API, view full recipes, and manage your orders in a cart.
 
