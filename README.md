@@ -4,7 +4,12 @@ A recipe ordering web app built with HTML, CSS and vanilla JavaScript. Search by
 
 **[Live demo](https://capstoneproject-level1.netlify.app)**
 
+## Screenshot-homepage
+
 ![Home page with hero and search and About](images/screenshot-home.png)
+
+## Screenshot-results
+
 ![Meal results with the cart open](images/screenshot-results.png)
 
 _Level 1 Capstone Project, Full Stack Web Development Online Bootcamp, Imperial College London._
