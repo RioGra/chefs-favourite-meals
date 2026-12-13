@@ -108,7 +108,7 @@ Upgrading to an AI-enhanced web application that helps users cook with what they
 **Gráinne Riordan**
 
 JavaScript Capstone Project - 2025
-- [GitHub](https://github.com/RioGra/chefs-favourite-meals)
+- [GitHub](https://github.com/RioGra)
 - [LinkedIn](https://www.linkedin.com/in/gráinne-riordan)
 
 ## Acknowledgements
