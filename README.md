@@ -87,20 +87,32 @@ chefs-favorite-meals/
 └── README.md
 ```
 
+## Next: AI-Enhanced Features (Optional by Design)
+
+Upgrading to an AI-enhanced web application that helps users cook with what they already have. AI is optional, clearly labelled, and only works with real recipes from TheMealDB — it never invents recipes.
+
+- **Smart "no results" help** - When a search finds no meals (e.g. a misspelling like "brocoli"), AI suggests similar ingredients to try
+- **Ingredient swap suggestions** - Optional "Suggest swaps" button in the recipe pop-up (e.g. "No double cream? Use crème fraîche")
+- **Transparent, cost-controlled AI** - AI suggestions labelled "AI suggested" and shown only when the user asks; requests handled by a Netlify serverless function (API key never exposed), with a daily request cap and a provider spending cap
+
+
 ## Possible improvements
 
 - Replace `prompt()` and `confirm()` with in-page forms for completing and clearing orders.
 - Make the app easier to use with a keyboard (for example, close pop-ups with the Esc key).
 
-## Credits
 
-- Recipe data and meal images: [TheMealDB](https://www.themealdb.com/)
-- Hero photo by SHOBAKHUL MANSURI on [Vecteezy](https://www.vecteezy.com/photo/65638756-gourmet-pumpkin-soup-steam) (Free License, attribution required)
-- Spices illustration by pch.vector on [Magnific](https://www.magnific.com/free-vector/spices-sketches-set_13683663.htm) (Free License, attribution required)
 
 ## Author
 
 **Gráinne Riordan**
 
-- [GitHub](https://github.com/RioGra/chefs-favorite-meals)
+JavaScript Capstone Project - 2025
+- [GitHub](https://github.com/RioGra/chefs-favourite-meals)
 - [LinkedIn](https://www.linkedin.com/in/gráinne-riordan)
+
+## Acknowledgements
+
+- Recipe data and meal images: [TheMealDB](https://www.themealdb.com/)
+- Hero photo by SHOBAKHUL MANSURI on [Vecteezy](https://www.vecteezy.com/photo/65638756-gourmet-pumpkin-soup-steam) (Free License, attribution required)
+- Spices illustration by pch.vector on [Magnific](https://www.magnific.com/free-vector/spices-sketches-set_13683663.htm) (Free License, attribution required)
